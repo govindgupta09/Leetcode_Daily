@@ -177,6 +177,7 @@ Leetcode_Daily............!!
 | [0010-regular-expression-matching](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0010-regular-expression-matching) |
 | [0079-word-search](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0115-distinct-subsequences) |
+| [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
 | [0940-distinct-subsequences-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0940-distinct-subsequences-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -269,6 +270,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0079-word-search) |
+| [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2685-count-the-number-of-complete-components) |
@@ -459,11 +461,13 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Reservoir Sampling
 |  |
