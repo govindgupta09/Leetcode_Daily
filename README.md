@@ -51,6 +51,7 @@ Leetcode_Daily............!!
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -289,6 +290,7 @@ Leetcode_Daily............!!
 | [1352-product-of-the-last-k-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1510-stone-game-iv) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -349,6 +351,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1260-shift-2d-grid) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3360-stone-removal-game) |
@@ -385,6 +388,7 @@ Leetcode_Daily............!!
 | [0143-reorder-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0143-reorder-list) |
 | [0486-predict-the-winner](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2487-remove-nodes-from-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3483-unique-3-digit-even-numbers) |
 ## Game Theory
@@ -497,4 +501,8 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
