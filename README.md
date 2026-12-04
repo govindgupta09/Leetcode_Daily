@@ -274,6 +274,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0079-word-search) |
+| [0386-lexicographical-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0386-lexicographical-numbers) |
 | [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -520,4 +521,8 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0241-different-ways-to-add-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0386-lexicographical-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0386-lexicographical-numbers) |
 <!---LeetCode Topics End-->
