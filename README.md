@@ -525,4 +525,5 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0386-lexicographical-numbers) |
+| [0440-k-th-smallest-in-lexicographical-order](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0440-k-th-smallest-in-lexicographical-order) |
 <!---LeetCode Topics End-->
