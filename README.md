@@ -185,6 +185,7 @@ Leetcode_Daily............!!
 | [0940-distinct-subsequences-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0940-distinct-subsequences-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -359,6 +360,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1260-shift-2d-grid) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -398,6 +400,7 @@ Leetcode_Daily............!!
 | [0273-integer-to-english-words](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0273-integer-to-english-words) |
 | [0486-predict-the-winner](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2487-remove-nodes-from-linked-list) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
