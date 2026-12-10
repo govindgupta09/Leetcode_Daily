@@ -301,6 +301,7 @@ Leetcode_Daily............!!
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -434,6 +435,7 @@ Leetcode_Daily............!!
 | ------- |
 | [0079-word-search](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0079-word-search) |
 | [1219-path-with-maximum-gold](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1219-path-with-maximum-gold) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
 |  |
