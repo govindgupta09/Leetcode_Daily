@@ -16,6 +16,7 @@ Leetcode_Daily............!!
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
+| [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -525,6 +526,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0241-different-ways-to-add-parentheses) |
+| [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
 ## Bracket Sequences
 |  |
 | ------- |
