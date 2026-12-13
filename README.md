@@ -115,6 +115,7 @@ Leetcode_Daily............!!
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0023-merge-k-sorted-lists) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0761-special-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0761-special-binary-string) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -162,6 +163,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
+| [0761-special-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0761-special-binary-string) |
 | [1288-remove-covered-intervals](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -183,6 +185,7 @@ Leetcode_Daily............!!
 | [0241-different-ways-to-add-parentheses](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0273-integer-to-english-words) |
 | [0606-construct-string-from-binary-tree](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0606-construct-string-from-binary-tree) |
+| [0761-special-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0761-special-binary-string) |
 | [0940-distinct-subsequences-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0940-distinct-subsequences-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
