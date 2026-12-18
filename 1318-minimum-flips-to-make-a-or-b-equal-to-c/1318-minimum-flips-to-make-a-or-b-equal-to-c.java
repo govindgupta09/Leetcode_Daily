@@ -9,8 +9,8 @@ class Solution {
                 if(unitA == 0 && unitB == 0){
                     flipCount++;
                 }
-            }
-            if(unitC == 0){
+            }else{
+            // if(unitC == 0){
                 if(unitA == 1){
                     flipCount++;
                 }
