@@ -39,6 +39,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0079-word-search) |
+| [0137-single-number-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0137-single-number-ii) |
 | [0486-predict-the-winner](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0835-image-overlap) |
@@ -348,6 +349,7 @@ Leetcode_Daily............!!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0137-single-number-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
