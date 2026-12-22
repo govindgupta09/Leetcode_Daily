@@ -8,6 +8,7 @@ Leetcode_Daily............!!
 | [0010-regular-expression-matching](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0010-regular-expression-matching) |
 | [0115-distinct-subsequences](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0115-distinct-subsequences) |
 | [0241-different-ways-to-add-parentheses](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0241-different-ways-to-add-parentheses) |
+| [0338-counting-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0940-distinct-subsequences-ii) |
@@ -350,6 +351,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0137-single-number-ii) |
+| [0338-counting-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0338-counting-bits) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
