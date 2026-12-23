@@ -52,6 +52,7 @@ Leetcode_Daily............!!
 | [1301-number-of-paths-with-max-score](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -138,6 +139,7 @@ Leetcode_Daily............!!
 ## Counting
 |  |
 | ------- |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -171,6 +173,7 @@ Leetcode_Daily............!!
 | [1096-brace-expansion-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1096-brace-expansion-ii) |
 | [1288-remove-covered-intervals](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1331-rank-transform-of-an-array) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -354,6 +357,7 @@ Leetcode_Daily............!!
 | [0338-counting-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0338-counting-bits) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
