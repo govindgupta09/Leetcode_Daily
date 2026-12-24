@@ -63,6 +63,7 @@ Leetcode_Daily............!!
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -359,6 +360,7 @@ Leetcode_Daily............!!
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3513-number-of-unique-xor-triplets-i) |
