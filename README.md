@@ -161,6 +161,7 @@ Leetcode_Daily............!!
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
+| [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -320,6 +321,7 @@ Leetcode_Daily............!!
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
@@ -361,6 +363,7 @@ Leetcode_Daily............!!
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3513-number-of-unique-xor-triplets-i) |
