@@ -16,6 +16,7 @@ Leetcode_Daily............!!
 | [1301-number-of-paths-with-max-score](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1301-number-of-paths-with-max-score) |
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1510-stone-game-iv) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -314,6 +315,7 @@ Leetcode_Daily............!!
 | [1352-product-of-the-last-k-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1510-stone-game-iv) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
@@ -362,6 +364,7 @@ Leetcode_Daily............!!
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -428,6 +431,7 @@ Leetcode_Daily............!!
 | [0486-predict-the-winner](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0779-k-th-symbol-in-grammar) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2487-remove-nodes-from-linked-list) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
@@ -552,6 +556,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0241-different-ways-to-add-parentheses) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
 ## Bracket Sequences
 |  |
