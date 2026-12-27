@@ -19,6 +19,7 @@ Leetcode_Daily............!!
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1872-stone-game-viii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1872-stone-game-viii) |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1900-the-earliest-and-latest-rounds-where-players-compete) |
+| [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -229,6 +230,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -324,6 +326,7 @@ Leetcode_Daily............!!
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
+| [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
@@ -367,6 +370,7 @@ Leetcode_Daily............!!
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2939-maximum-xor-product](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2939-maximum-xor-product) |
+| [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3513-number-of-unique-xor-triplets-i) |
