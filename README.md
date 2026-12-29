@@ -86,6 +86,7 @@ Leetcode_Daily............!!
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3620-network-recovery-pathways](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3620-network-recovery-pathways) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -249,6 +250,7 @@ Leetcode_Daily............!!
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3310-remove-methods-from-project) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
@@ -256,6 +258,7 @@ Leetcode_Daily............!!
 | [2685-count-the-number-of-complete-components](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -274,6 +277,7 @@ Leetcode_Daily............!!
 | [1301-number-of-paths-with-max-score](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1301-number-of-paths-with-max-score) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
 | ------- |
@@ -303,6 +307,7 @@ Leetcode_Daily............!!
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3310-remove-methods-from-project) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Math
 |  |
 | ------- |
