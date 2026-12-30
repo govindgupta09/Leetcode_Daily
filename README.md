@@ -65,6 +65,7 @@ Leetcode_Daily............!!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -105,6 +106,7 @@ Leetcode_Daily............!!
 | [1331-rank-transform-of-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1386-cinema-seat-allocation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -145,6 +147,7 @@ Leetcode_Daily............!!
 |  |
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -209,6 +212,7 @@ Leetcode_Daily............!!
 | [1927-sum-game](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/govindgupta09/Leetcode_Daily/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
