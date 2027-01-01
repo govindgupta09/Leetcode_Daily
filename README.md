@@ -236,6 +236,7 @@ Leetcode_Daily............!!
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0278-first-bad-version) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/govindgupta09/Leetcode_Daily/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/govindgupta09/Leetcode_Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -585,4 +586,8 @@ Leetcode_Daily............!!
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0386-lexicographical-numbers) |
 | [0440-k-th-smallest-in-lexicographical-order](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0440-k-th-smallest-in-lexicographical-order) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/govindgupta09/Leetcode_Daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
